@@ -11,7 +11,7 @@ Installation is the same as [makeo/cubiboot](https://github.com/makeo/cubiboot) 
 preboot_delay_ms = 2000
 ```
 
-2000 ms is pretty much the perfect amount of delay to show the full boot animation on a DOL-001 with a Bitfunx Digital HDMI Adapter (GCVideo), but you can adjust this to any amount to fit your specific mod/adapter (2000 = 2 seconds).
+2000 ms is pretty much the perfect amount of delay to show the full boot animation on an NTSC-J DOL-001 with a Bitfunx Digital HDMI Adapter (GCVideo), but you can adjust this to any amount to fit your specific mod/adapter (2000 = 2 seconds).
 
 ### Disclaimer
 
