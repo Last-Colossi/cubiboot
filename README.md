@@ -1,3 +1,25 @@
+## About this fork
+
+This is a fork of [makeo/cubiboot](https://github.com/makeo/cubiboot) which changes the `preboot_delay_ms` function to extend the boot animation from the first frame. This allows the user to essentially "delay" the boot animation to give video output mods/adapters like GCVideo time to sync with the display before the animation actually starts.
+
+### Installation
+
+Installation is the same as [makeo/cubiboot](https://github.com/makeo/cubiboot) — just create a `config.ini` file at the root of your SD card and add the following inside:
+
+```ini
+[cubeboot]
+preboot_delay_ms = 2000
+```
+
+2000 ms is pretty much the perfect amount of delay to show the full boot animation on a DOL-001 with a Bitfunx Digital HDMI Adapter (GCVideo), but you can adjust this to any amount to fit your specific mod/adapter (2000 = 2 seconds).
+
+### Disclaimer
+
+This fork was created with Claude Code, so I fully understand and am sympathetic to those who wish to not engage with this fork because of that. I simply had no other way of fixing this issue for my personal GameCube and couldn't find a fix made by anyone else.
+
+---
+
+
 # cubiboot
 
 This is a fork of [cubeboot](https://github.com/OffBroadway/cubeboot) by [TeamOffBroadway](https://github.com/OffBroadway) with support for SD2SP2, SD Gecko or similar SD adapters.
