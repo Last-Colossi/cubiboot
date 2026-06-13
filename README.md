@@ -15,7 +15,7 @@ preboot_delay_ms = 2000
 
 ### Disclaimer
 
-This fork was created with Claude Code, so I fully understand and am sympathetic to those who wish to not engage with this fork because of that. I simply had no other way of fixing this issue for my personal GameCube and couldn't find a fix made by anyone else.
+I simply had no other way of fixing this issue for my personal GameCube and couldn't find a fix made by anyone else.
 
 ---
 
